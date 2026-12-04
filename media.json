@@ -1,0 +1,122 @@
+[
+  {
+    "page": 1,
+    "x": 0.3533,
+    "y": 0.3298,
+    "w": 0.2942,
+    "h": 0.2289,
+    "src": "media/ModelBear.png"
+  },
+  {
+    "page": 1,
+    "x": 0.6628,
+    "y": 0.4182,
+    "w": 0.2942,
+    "h": 0.2143,
+    "src": "media/BearRender.png"
+  },
+  {
+    "page": 1,
+    "x": 0.3517,
+    "y": 0.6554,
+    "w": 0.295,
+    "h": 0.2559,
+    "src": "media/GuassianSplatVideo-ezgif.com-optimize.gif"
+  },
+  {
+    "page": 1,
+    "x": 0.6644,
+    "y": 0.67,
+    "w": 0.2934,
+    "h": 0.2122,
+    "src": "media/Unity Lights.png"
+  },
+  {
+    "page": 1,
+    "x": 0.0454,
+    "y": 0.6991,
+    "w": 0.2942,
+    "h": 0.2133,
+    "src": "media/Exercise1-ezgif.com-optimize.gif"
+  },
+  {
+    "page": 2,
+    "x": 0.3549,
+    "y": 0.1019,
+    "w": 0.2918,
+    "h": 0.2133,
+    "src": "media/Pixelated_Shader.png"
+  },
+  {
+    "page": 2,
+    "x": 0.6636,
+    "y": 0.1623,
+    "w": 0.2934,
+    "h": 0.2133,
+    "src": "media/Basesline.png"
+  },
+  {
+    "page": 2,
+    "x": 0.0446,
+    "y": 0.2382,
+    "w": 0.295,
+    "h": 0.2133,
+    "src": "media/LensFlare.gif"
+  },
+  {
+    "page": 2,
+    "x": 0.6628,
+    "y": 0.4172,
+    "w": 0.2942,
+    "h": 0.2143,
+    "src": "media/Static Batching.png"
+  },
+  {
+    "page": 2,
+    "x": 0.662,
+    "y": 0.671,
+    "w": 0.2942,
+    "h": 0.2143,
+    "src": "media/GPU Instanced.png"
+  },
+  {
+    "page": 2,
+    "x": 0.0446,
+    "y": 0.698,
+    "w": 0.2934,
+    "h": 0.2153,
+    "src": "media/Pixelated_Shader1.png"
+  },
+  {
+    "page": 3,
+    "x": 0.3549,
+    "y": 0.1217,
+    "w": 0.2926,
+    "h": 0.2268,
+    "src": "media/KDTREE_Regions.gif"
+  },
+  {
+    "page": 3,
+    "x": 0.0462,
+    "y": 0.2507,
+    "w": 0.2926,
+    "h": 0.2143,
+    "src": "media/Global_light_on.png"
+  },
+  {
+    "page": 3,
+    "x": 0.3533,
+    "y": 0.4338,
+    "w": 0.2942,
+    "h": 0.2133,
+    "src": "media/Voxel.gif"
+  },
+  {
+    "page": 3,
+    "x": 0.0446,
+    "y": 0.4973,
+    "w": 0.2934,
+    "h": 0.2143,
+    "src": "media/Global_ligth_off.png"
+  }
+]
